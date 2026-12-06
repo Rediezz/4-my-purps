@@ -7,16 +7,4 @@
 </p>
 <img width="800" height="100" alt="Tak berjudul253_20261206145309" src="https://github.com/user-attachments/assets/599e8b31-1190-4229-9ad9-390359db576b" />
 
-<p align="center">
-<table>
-  <tr>
-    <td valign="center">
-      <h2><span style="color:#C8997D;"><p align="center">$${\color{#592693FF} MY \space FANDOM !}$$</span>:</h2>
-    </td>
-    <td align="center">
-      <img src="https://i.postimg.cc/63PWLNHw/61e56fae-original.gif" width="50">
-    </td>
-  </tr>
-</table>
-</p>
-$${\color{#592693FF} about \space me!}$$
+<img src="https://i.postimg.cc/63PWLNHw/61e56fae-original.gif" width="50">
