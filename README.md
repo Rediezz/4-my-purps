@@ -11,12 +11,12 @@
 <table>
   <tr>
     <td valign="center">
-      <h2><span style="color:#C8997D;"><p align="center">$${\color{#C8997D} MY \space FANDOM !}$$</span>:</h2>
+      <h2><span style="color:#C8997D;"><p align="center">$${\color{#592693FF} MY \space FANDOM !}$$</span>:</h2>
     </td>
     <td align="center">
-      <img src="https://i.postimg.cc/wB1wSFW6/1e1436ee-original.gif" width="50">
+      <img src="https://i.postimg.cc/63PWLNHw/61e56fae-original.gif" width="50">
     </td>
   </tr>
 </table>
 </p>
-$${\color{#C8997D} about \space me!}$$
+$${\color{#592693FF} about \space me!}$$
