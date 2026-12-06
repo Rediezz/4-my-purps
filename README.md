@@ -1,3 +1,5 @@
+<img alt="Static Badge" src="https://img.shields.io/badge/Security-the?style=for-the-badge&logo=The&label=The&labelColor=%23B22222&color=%23592693">
+
 <img width="800" height="100" alt="Tak berjudul253_20261206145138" src="https://github.com/user-attachments/assets/8c6b623b-81d3-49e4-87e6-a48745f32e6e" />
 
 <p align="center">
