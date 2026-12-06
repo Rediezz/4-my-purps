@@ -4,3 +4,6 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1000&pause=1000&color=9064AF&background=D5B4C909&center=true&width=435&lines=I+wish+you+were;DEAD." alt="Typing SVG" /></a>
 </p>
 <img width="800" height="100" alt="Tak berjudul253_20261206145309" src="https://github.com/user-attachments/assets/599e8b31-1190-4229-9ad9-390359db576b" />
+
+
+$${\color{#C8997D} about \space me!}$$
