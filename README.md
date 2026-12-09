@@ -14,8 +14,8 @@
                    ..  𝗖𝗛𝗔𝗣𝗧𝗘𝗥  I  :    The “Introduction”. . .　　  
 
 <details>
-<summary><b>$${\color{#BF00FF} about \space me!}$$</b></summary>
-.
+<summary><b>About Me</b></summary>
+.$${\color{#BF00FF} text \space here!}$$
 uh
 
 </details>
