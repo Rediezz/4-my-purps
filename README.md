@@ -11,14 +11,12 @@
 
 <img width="1500" height="105" alt="Tak berjudul256_20261209105036" src="https://github.com/user-attachments/assets/70ad86c4-3015-4c7f-91e8-92a4a9541d33" />
 
-                   ..  𝗖𝗛𝗔𝗣𝗧𝗘𝗥  I  :    The “Introduction”. . .　　  
-
-<details>
-<summary><b>About Me</b></summary>
-.$${\color{#BF00FF} text \space here!}$$
-uh
-
-</details>
+                                   .. Text ..　　  
+<p align="center">
+<p><span style="color:#E0934D;">
+        text
+      </span></p>
+</p>      
 
 <img width="1500" height="105" alt="Tak berjudul256_20261209105036" src="https://github.com/user-attachments/assets/70ad86c4-3015-4c7f-91e8-92a4a9541d33" />
 
