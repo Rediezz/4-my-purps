@@ -18,6 +18,9 @@
 <p align="center">
 <img src="https://i.postimg.cc/QtHxrrsN/7ec08256.gif" width="50">
 </p>
+<p align="center">
+<img src="https://i.postimg.cc/QtHxrrsN/7ec08256.gif" width="50">
+</p>
     
 <p align="center"> <a href="https://rentry.co/izzymoths">Rentry . <a href="https://lunarmoth.atabook.org/?page=1">新book . <a
 href="https://lunarsmoths.straw.page/">StrawPage . <a
