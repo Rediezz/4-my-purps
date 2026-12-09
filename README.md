@@ -31,7 +31,7 @@ href="https://pronouns.cc/@LunarMoth">Pronouns . <a</p>
 <img width="450" height="250" alt="Tak berjudul258_20261209195306" src="https://github.com/user-attachments/assets/d0acfd4e-a276-4258-8ca7-59e2b306e7d3" />
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1000&pause=1000&color=9064AF&background=D5B4C909&center=true&width=435&lines=I+wish+you+were;DEAD." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Caveat&size=30&duration=1000&pause=1000&color=C541F7&center=true&width=435&lines=I+wish+you+were;DEAD." alt="Typing SVG" /></a>
 </p>
 
 <img width="1500" height="105" alt="Tak berjudul256_20261209105036" src="https://github.com/user-attachments/assets/70ad86c4-3015-4c7f-91e8-92a4a9541d33" />
