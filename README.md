@@ -3,7 +3,7 @@
 <img width="1500" height="105" alt="Tak berjudul256_20261209105036" src="https://github.com/user-attachments/assets/70ad86c4-3015-4c7f-91e8-92a4a9541d33" />
 
 <p align="Center">
-<img width="550" height="350" alt="Tak berjudul255_20261209203216" src="https://github.com/user-attachments/assets/2fc1c7bd-4ffd-4049-ac96-aa11481c7980" />
+<img width="550" height="350" alt="Tak berjudul271_Dipulihkan_20261213210044" src="https://github.com/user-attachments/assets/5bc2ef9b-6577-46e5-b8be-5e92c222c899" />
 </p>
 
 <p align="center">
