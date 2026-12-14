@@ -18,7 +18,8 @@
 
 <p align="center">$${\color{#C541F7} Visage, \space Purple, \space Silk, \space Sunny.!}$$</p>
 <p align="center">$${\color{#9E34C6} Reserved \space person}$$</p>
-<p align="center">$${\color{#762794} Visage, \space Purple, \space Silk, \space Sunny.!}$$</p><p align="center">$${\color{#C541F7} Visage, \space Purple, \space Silk, \space Sunny.!}$$</p>
+<p align="center">$${\color{#762794} idk wait }$$</p>
+<p align="center">$${\color{#4F1A63} idk!}$$</p>
 
 <p align="center">
 <img src="https://i.postimg.cc/QtHxrrsN/7ec08256.gif" width="50">
