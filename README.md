@@ -16,6 +16,8 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Caveat&size=30&duration=2500&pause=600&color=C541F7&background=FF6B6B00&center=true&width=435&lines=++++++++++++++++++++%22Irresponsible%2C+huh%3F%22;++++++++++++++++++++%22I+don't+see+anything+in+that+manual.%22" alt="Typing SVG" /></a>
 </p>  
 
+<p align="center">$${\color{#C541F7} about \space me!}$$</p>
+
 <p align="center">
 <img src="https://i.postimg.cc/QtHxrrsN/7ec08256.gif" width="50">
 <img src="https://i.postimg.cc/Kj87bjj7/zvh91l.gif" width="50">
