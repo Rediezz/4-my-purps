@@ -32,7 +32,7 @@
 
 <img width="1500" height="105" alt="Tak berjudul256_20261209105036" src="https://github.com/user-attachments/assets/70ad86c4-3015-4c7f-91e8-92a4a9541d33" />
 
-<img width="450" height="250" alt="Tak berjudul273_20261214194800" src="https://github.com/user-attachments/assets/bf1ce848-87bc-4761-b5f1-c36e4faf2be3" />
+<img width="450" height="250" alt="Tak berjudul273_20261215114542" src="https://github.com/user-attachments/assets/0b97741e-d2c9-437d-b914-72ee05a97a03" />
 
 <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Caveat&size=30&duration=2500&pause=600&color=C541F7&center=true&width=435&lines=I+didnt+mean+to+%22This%22+to+happen.;I'm...+Sorry+redys...;I'm+deeply+sorry+you+ended+like+this." alt="Typing SVG" /></a>
